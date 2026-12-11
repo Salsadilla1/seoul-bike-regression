@@ -14,13 +14,10 @@ Repo: <https://github.com/Salsadilla1/seoul-bike-regression>
 
 | Branch | Kegunaan |
 |---|---|
-| `main` | Versi stabil |
-| `development` | Integrasi sebelum rilis |
-| `sadil/eda` | EDA — Sadil |
-| `titin/preprocessing` | Preprocessing — Titin |
-| `aisyah/modeling` | Pemodelan — Aisyah |
-| `titin/evaluation` | Evaluasi — Titin |
-| `ripa/docs` | README & dokumentasi — Ripa |
+| `main` | Versi utama — baca data & notebook dari sini |
+| `sadil/eda` | Tempat menyimpan hasil EDA — Sadil |
+
+> Branch anggota lain dibuat lagi kalau sudah mulai mengerjakan bagiannya. Sekarang cukup dua ini.
 
 Tambahkan anggota lain lewat **Settings → Collaborators → Add people**, lalu mereka menerima undangan dari email/notifikasi GitHub.
 
@@ -145,7 +142,7 @@ tarik dulu    ->   kerjakan file sendiri   ->   commit jelas   ->   push ke bran
 !git pull         01/02/03/04 + outputs        "Tambah EDA..."     git push origin <branch>
                                                      |
                                                      v
-                                             PR ke development -> PR ke main
+                                                  PR ke main
 ```
 
 - Sebelum mulai: `!git pull` (atau buka lagi notebook dari GitHub).

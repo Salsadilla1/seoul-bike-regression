@@ -79,20 +79,17 @@ pip install -r requirements.txt
 
 | Branch | Pemilik | Fokus |
 |---|---|---|
-| `main` | bersama | Versi stabil/rilis |
-| `development` | bersama | Integrasi semua pekerjaan sebelum merge ke `main` |
+| `main` | bersama | Versi utama: data, modul, notebook, dan hasil akhir |
 | `sadil/eda` | Sadil | `01_eda.ipynb`, `outputs/eda/`, data dictionary |
-| `titin/preprocessing` | Titin | `preprocessing.py`, `02_preprocessing.ipynb`, `outputs/figures`, `outputs/tables` |
-| `aisyah/modeling` | Aisyah | `03_modeling.ipynb`, model tersimpan |
-| `titin/evaluation` | Titin | `04_evaluation.ipynb` |
-| `ripa/docs` | Ripa | README, requirements, teori & pustaka (Bab I–II) |
+
+> Branch anggota lain akan dibuat lagi saat mereka mulai mengerjakan bagiannya. Sekarang cukup dua branch ini.
 
 ### Aturan Kerja
 
 - Ambil versi terbaru sebelum mulai (`!git pull`) agar tidak menimpa pekerjaan teman.
 - Satu orang mengerjakan satu notebook/file; hindari edit file yang sama bersamaan.
 - Commit sering dengan pesan yang jelas, misalnya `Tambah EDA pola jam dan musim`, bukan sekadar `update`.
-- Merge ke `development` dulu, baru ke `main` setelah saling dicek.
+- Selesai di `sadil/eda`, lalu kirim Pull Request ke `main` setelah dicek bersama.
 - **Jangan** memasukkan token, kata sandi, atau data pribadi ke repo.
 
 ## Status Lisensi
